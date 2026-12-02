@@ -1,0 +1,12 @@
+# Dependencies & build output
+node_modules/
+dist/
+coverage/
+
+# OS & editor junk
+.DS_Store
+*.log
+*.tsbuildinfo
+
+# IMPORTANT: /.kiro is intentionally tracked in version control for Kiroween 2026
+# Never add .kiro or its subdirectories here.

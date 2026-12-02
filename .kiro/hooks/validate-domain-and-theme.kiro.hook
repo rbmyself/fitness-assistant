@@ -1,0 +1,19 @@
+{
+  "enabled": true,
+  "name": "Validate Fitness Math & Costume Theme Tokens",
+  "description": "Runs TypeScript strict checks and fast-check property-based tests whenever domain logic, UI components, or theme stylesheets are saved.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      "src/**/*.ts",
+      "src/**/*.tsx",
+      "src/**/*.css",
+      "tokens.css"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Run `npm run verify` to ensure TypeScript types, Mifflin-St Jeor TDEE / macro calorie invariants (4P + 4C + 9F), and muscle fatigue bounds pass. Also verify that no raw hex or rgb colors bypassed `tokens.css`."
+  }
+}
